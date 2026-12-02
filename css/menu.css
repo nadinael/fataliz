@@ -1,22 +1,8 @@
-.menu-bar ul{
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-}
-.menu-bar ul li a{
-    text-decoration: none;
-    display: inline-block;
-    
+nav.navbar{
+    width: 100%;
 }
 
-.top-menu{
-   margin-top: 0;
-    margin-left: 0;
-    height: 70px;
-    width: 800px;
-    background-color: #f58840;
-    position: absolute top;
+nav.bg-color{
+   background-color: #f58840;
+   color: #fff;
 }
