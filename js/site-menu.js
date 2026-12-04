@@ -7,10 +7,10 @@ class SiteMenu extends HTMLElement {
 
             <ul class="navbar-nav d-flex flex-row flex-wrap justify-content-center w-100">
                 <li class="nav-item ">
-                    <a class="nav-link fg-white" aria-current="page" href="/index.html">Início</a>
+                    <a class="nav-link fg-white" aria-current="page" href="./index.html">Início</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link fg-white" href="/biografia.html">Bio</a>
+                    <a class="nav-link fg-white" href="./biografia.html">Bio</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link fg-white" href="#">Formação</a>
