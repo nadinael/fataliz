@@ -49,13 +49,13 @@
   /* google fonts*/
 
   .silkscreen-regular {
-      font-family: "Silkscreen", sans-serif;
+      font-family: "Silkscreen-Regular", sans-serif;
       font-weight: 400;
       font-style: normal;
   }
 
   .silkscreen-bold {
-      font-family: "Silkscreen", sans-serif;
+      font-family: "Silkscreen-Regular", sans-serif;
       font-weight: 500;
       font-style: normal;
   }
@@ -69,9 +69,26 @@
   }
 
   .texto-pixelado {
-      font-family: "Silkscreen", sans-serif;
+      font-family: "Silkscreen-Regular", sans-serif;
       font-weight: 400;
       font-style: normal;
+  }
+
+
+  @font-face {
+      font-family: "Silkscreen-Regular";
+      src: url("../assets/fonts/Silkscreen-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+  }
+
+  @font-face {
+      font-family: "Silkscreen-Bold";
+      src: url("../assets/fonts/Silkscreen-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
   }
 
   :root {
