@@ -1,5 +1,11 @@
 nav.navbar {
     width: 100%;
+    font-family: "Silkscreen-Regular", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+
+
 }
 
 nav.bg-color {
@@ -7,7 +13,32 @@ nav.bg-color {
     color: var(--color-font-menu);
 }
 
+li.nav-item:hover {
+    border-radius: 80px;
+    transition: 1.0s;
+    background-color: var(--color-bg-menu-hover);
+}
+
+
+
 :root {
     --color-bg-menu: #f58840;
+    --color-bg-menu-hover: #e06d21;
     --color-font-menu: #fff;
+}
+
+@font-face {
+    font-family: "Silkscreen-Regular";
+    src: url("../assets/fonts/Silkscreen-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Silkscreen-Bold";
+    src: url("../assets/fonts/Silkscreen-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
 }
