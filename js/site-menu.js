@@ -16,10 +16,10 @@ class SiteMenu extends HTMLElement {
                     <a class="nav-link fg-white" href="#">Formação</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link fg-white" href="#">Acervo Acadêmico</a>
+                    <a class="nav-link fg-white" href="./acervo.html">Acervo Acadêmico</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link fg-white">Portfólio</a>
+                    <a class="nav-link fg-white"  href="#">Portfólio</a>
                 </li>
             </ul>
 

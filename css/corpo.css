@@ -68,10 +68,16 @@
       color: var(--color-font-splash);
   }
 
-  .texto-pixelado {
+  .texto-pixelizado {
       font-family: "Silkscreen-Regular", sans-serif;
-      font-weight: 400;
+      font-weight: 300;
       font-style: normal;
+      font-size: 1.2em;
+      ;
+  }
+
+  .texto-bio {
+      font-family: "Sansation",Georgia, 'Times New Roman', Times, serif;
   }
 
 
@@ -88,6 +94,12 @@
       src: url("../assets/fonts/Silkscreen-Bold.ttf") format("truetype");
       font-weight: 700;
       font-style: normal;
+      font-display: swap;
+  }
+
+  @font-face {
+      font-family: "Sansation";
+      src: url("../assets/fonts/Sansation-Regular.ttf") format("truetype");
       font-display: swap;
   }
 
