@@ -1,8 +1,13 @@
-nav.navbar{
+nav.navbar {
     width: 100%;
 }
 
-nav.bg-color{
-   background-color: #f58840;
-   color: #fff;
+nav.bg-color {
+    background-color: var(--color-bg-menu);
+    color: var(--color-font-menu);
+}
+
+:root {
+    --color-bg-menu: #f58840;
+    --color-font-menu: #fff;
 }

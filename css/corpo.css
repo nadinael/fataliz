@@ -17,7 +17,7 @@
   img.main-image {
       padding-left: 0;
       left: -50;
-      height: 900px;
+      height: 850px;
   }
 
   .rodape {
@@ -26,11 +26,12 @@
       left: 0px;
       width: 100%;
       z-index: 10;
-      background-color: #f58840;
+      background-color: var(--color-bg-menu);
       height: 60px;
   }
-  .rodape footer{
-    height: 100%;
+
+  .rodape footer {
+      height: 100%;
   }
 
   .rodape-container {
@@ -42,5 +43,39 @@
   }
 
   .rodape-texto {
-      color: #fff;
+      color: var(--color-font-menu)
+  }
+
+  /* google fonts*/
+
+  .silkscreen-regular {
+      font-family: "Silkscreen", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+  }
+
+  .silkscreen-bold {
+      font-family: "Silkscreen", sans-serif;
+      font-weight: 500;
+      font-style: normal;
+  }
+
+  .silkscreen-bold .destaque {
+      color: var(--color-font-splash);
+  }
+
+  span.destaque {
+      color: var(--color-font-splash);
+  }
+
+  .texto-pixelado {
+      font-family: "Silkscreen", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+  }
+
+  :root {
+      --color-bg-menu: #f58840;
+      --color-font-menu: #fff;
+      --color-font-splash: #f58840;
   }
